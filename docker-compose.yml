@@ -1,0 +1,12 @@
+services:
+  wayfitness-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+        - APP_URL=${APP_URL:-}
+    restart: always
+    expose:
+      - 80
+    # O Coolify gerencia as labels do Traefik automaticamente quando você configura o domínio no painel.

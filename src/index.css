@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-blue: #000080;
+  --color-soft-bg: #f0f0f0;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .neu-flat {
+    background: #f0f0f0;
+    box-shadow: 20px 20px 60px #cccccc, -20px -20px 60px #ffffff;
+  }
+  
+  .neu-flat-sm {
+    background: #f0f0f0;
+    box-shadow: 10px 10px 30px #cccccc, -10px -10px 30px #ffffff;
+  }
+
+  .neu-pressed {
+    background: #f0f0f0;
+    box-shadow: inset 20px 20px 60px #cccccc, inset -20px -20px 60px #ffffff;
+  }
+
+  .neu-button {
+    background: #f0f0f0;
+    box-shadow: 8px 8px 16px #cccccc, -8px -8px 16px #ffffff;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .neu-button:hover {
+    box-shadow: 4px 4px 8px #cccccc, -4px -4px 8px #ffffff;
+    transform: translateY(2px);
+  }
+
+  .neu-button:active {
+    box-shadow: inset 4px 4px 8px #cccccc, inset -4px -4px 8px #ffffff;
+    transform: translateY(4px);
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans antialiased;
+}
